@@ -8,20 +8,20 @@ A restrained academic personal site inspired by the `msaveski/www_personal` stru
 
 ### Palette
 
-| Role | Token | Light | Dark | Usage |
-|------|-------|-------|------|-------|
-| Surface/primary | --surface-primary | #FFFFFF | #111111 | Page background |
-| Surface/secondary | --surface-secondary | #F7F7F7 | #181818 | Quiet fills |
-| Text/primary | --text-primary | #222222 | #F2F2F2 | Main text and titles |
-| Text/secondary | --text-secondary | #555555 | #C8C8C8 | Body support text |
-| Text/tertiary | --text-tertiary | rgba(0, 0, 0, 0.48) | rgba(255, 255, 255, 0.5) | Footer, time labels |
-| Border/default | --border-default | #EEEEEE | #303030 | Section rules |
-| Accent/primary | --accent-primary | #1F77B4 | #76B7E8 | Links |
-| Accent/hover | --accent-hover | #0F5F96 | #9ACCF0 | Link hover |
+| Role | Token | Light | Usage |
+|------|-------|-------|-------|
+| Surface/primary | --surface-primary | #FFFFFF | Page background |
+| Surface/secondary | --surface-secondary | #F7F7F7 | Quiet fills |
+| Text/primary | --text-primary | #222222 | Main text and titles |
+| Text/secondary | --text-secondary | #555555 | Body support text |
+| Text/tertiary | --text-tertiary | rgba(0, 0, 0, 0.48) | Footer, time labels |
+| Border/default | --border-default | #EEEEEE | Section rules |
+| Accent/primary | --accent-primary | #1F77B4 | Links |
+| Accent/hover | --accent-hover | #0F5F96 | Link hover |
 
 ### Rules
 
-- Use white as the default surface.
+- Use white as the default surface. The site has no dark theme.
 - Use thin neutral rules for structure.
 - Accent appears only on links and focus states.
 
@@ -41,7 +41,8 @@ A restrained academic personal site inspired by the `msaveski/www_personal` stru
 
 ### Font Stack
 
-- Primary: Raleway, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif
+- Primary: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif
+- The site uses the visitor's system font. No web font is loaded.
 
 ### Rules
 
