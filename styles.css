@@ -47,7 +47,7 @@ a:hover {
 }
 
 a:focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--accent-primary), transparent 65%);
+  outline: 3px solid var(--accent-primary);
   outline-offset: 3px;
 }
 
