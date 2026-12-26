@@ -186,6 +186,10 @@ h3 {
   margin-bottom: 0;
 }
 
+.paper-text {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .paper p {
   margin-bottom: var(--space-1);
 }
