@@ -168,6 +168,7 @@ h3 {
 .docs-section {
   border-top: 1px solid var(--border-default);
   padding: var(--space-12) 0;
+  scroll-margin-top: 64px;
 }
 
 .navbar + .docs-section {
@@ -346,6 +347,7 @@ h3 {
 
   .docs-section {
     padding: var(--space-10) 0;
+    scroll-margin-top: 56px;
   }
 
   .paper {
