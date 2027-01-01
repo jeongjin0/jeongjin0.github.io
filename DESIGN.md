@@ -2,7 +2,7 @@
 
 ## 1. Atmosphere & Identity
 
-A restrained academic personal site inspired by the `msaveski/www_personal` structure: portrait-led header, thin section navigation, concise bio, education, illustrated publication entries, and links. The signature is low-friction readability: narrow measure, simple typography, thin rules, and research figures used as the primary visual language.
+A restrained academic personal site inspired by the `msaveski/www_personal` structure: portrait-led header, thin section navigation, concise bio, illustrated publication entries, education, and links. The signature is low-friction readability: narrow measure, simple typography, thin rules, and research figures used as the primary visual language.
 
 ## 2. Color
 
@@ -73,7 +73,7 @@ All spacing derives from a base of 4px.
 
 - Max content width: 800px
 - Header layout: 160px portrait beside the academic identity block
-- Publication layout: 240px representative figure beside paper metadata
+- Publication layout: 300px representative figure beside paper metadata
 - Mobile layout: single column with horizontally scrollable nav
 
 ### Rules
@@ -98,7 +98,7 @@ All spacing derives from a base of 4px.
 
 ### Paper
 
-- Structure: representative paper figure, linked title, author line, venue line, and button links.
+- Structure: representative paper figure in its own proportions, title, author line, venue line, a one or two sentence summary, and button links. Papers without a public link have no buttons, and their figure opens the image.
 - Variants: standard only.
 - Accessibility: linked title plus explicit Paper button.
 

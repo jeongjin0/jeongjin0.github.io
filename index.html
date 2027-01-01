@@ -40,7 +40,7 @@
         />
         <div class="main-description">
           <h1>Jeongjin Shin</h1>
-          <p>AI researcher</p>
+          <p>M.S. student in Artificial Intelligence, Korea University</p>
           <p>Trustworthy AI / Agentic AI / Deep learning security</p>
           <p class="social-links" aria-label="Profile links">
             <a
@@ -74,18 +74,20 @@
 
       <nav class="navbar" aria-label="Section navigation">
         <a href="#bio">Bio</a>
-        <a href="#education">Education</a>
         <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
         <a href="#links">Links</a>
       </nav>
 
       <section class="docs-section" id="bio" aria-labelledby="bio-title">
         <h2 id="bio-title">Bio</h2>
         <p>
-          I am an AI researcher interested in trustworthy AI, agentic AI, backdoor
-          attacks, and deep learning security. My research focuses on understanding
-          and evaluating how machine learning systems can fail under adversarial or
-          misaligned behavior.
+          I am an M.S. student in Artificial Intelligence at
+          <strong>Korea University</strong>, working on trustworthy AI and agentic AI.
+          My latest paper, accepted to <strong>ICLR 2027</strong>, certifies robustness
+          up to 1,000× faster than previous diffusion-based methods on ImageNet.
+          Previously, I studied backdoor attacks as an Undergraduate Researcher at
+          <strong>POSTECH</strong>.
         </p>
         <p>
           This page covers my research. My projects, work history, and writing are at
@@ -93,39 +95,28 @@
         </p>
       </section>
 
-      <section class="docs-section" id="education" aria-labelledby="education-title">
-        <h2 id="education-title">Education</h2>
-        <ol class="education-list">
-          <li>
-            <span class="time">2026-2028</span>
-            <span>
-              <strong>Korea University</strong><br />
-              M.S. in Artificial Intelligence, Mar 2026 - Mar 2028.
-            </span>
-          </li>
-          <li>
-            <span class="time">-2023</span>
-            <span>
-              <strong>Academic Credit Bank System</strong><br />
-              Computer Science, through 2023.
-            </span>
-          </li>
-        </ol>
-      </section>
-
       <section class="docs-section" id="publications" aria-labelledby="publications-title">
         <h2 id="publications-title">Publications</h2>
-        <p>
-          Selected papers are listed below. The newest version is linked when available.
-        </p>
-
-        <article class="paper paper-text">
+        <article class="paper">
+          <a class="paper-figure" href="./assets/paper-fast-randomized-smoothing.svg">
+            <img
+              src="./assets/paper-fast-randomized-smoothing.svg"
+              width="252"
+              height="226"
+              alt="Certified accuracy versus throughput on ImageNet at radius 1.5. RepDS-H+ reaches 64.2%, above DensePure and DDS with DINOv3-H+ at 54.6%."
+            />
+          </a>
           <div class="paper-details">
             <p class="title">
               Fast Randomized Smoothing via Representation Space Denoising
             </p>
             <p><strong>Jeongjin Shin</strong>, Jongheon Jeong</p>
-            <p><em>ICLR 2027.</em></p>
+            <p class="venue">ICLR 2027</p>
+            <p class="summary">
+              RepDS removes noise from a vision encoder's features instead of
+              reconstructing the image. It runs up to 1,000× faster than previous
+              diffusion-based methods on ImageNet.
+            </p>
           </div>
         </article>
 
@@ -147,8 +138,11 @@
               </a>
             </p>
             <p><strong>Jeongjin Shin</strong>, Sangdon Park<sup>*</sup></p>
-            <p class="small-note"><sup>*</sup> Corresponding author</p>
-            <p><em>arXiv, 2024.</em></p>
+            <p class="venue">arXiv 2024 <span class="note">(<sup>*</sup>corresponding author)</span></p>
+            <p class="summary">
+              A backdoor that stays dormant, even when triggered, until the model is
+              fine-tuned. It passes inspections made before that.
+            </p>
             <p class="paper-buttons">
               <a class="button" href="https://arxiv.org/abs/2411.14449">Paper</a>
             </p>
@@ -175,12 +169,37 @@
               </a>
             </p>
             <p><strong>Jeongjin Shin</strong></p>
-            <p><em>ICIP 2024.</em></p>
+            <p class="venue">IEEE ICIP 2024</p>
+            <p class="summary">
+              Invisible triggers that make an object detector miss, mislabel, or invent
+              objects.
+            </p>
             <p class="paper-buttons">
               <a class="button" href="https://ieeexplore.ieee.org/document/10647450/">Paper</a>
+              <a class="button" href="https://github.com/jeongjin0/invisible-backdoor-object-detection">Code</a>
             </p>
           </div>
         </article>
+      </section>
+
+      <section class="docs-section" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ol class="education-list">
+          <li>
+            <span class="time">2026–2028</span>
+            <span>
+              <strong>Korea University</strong><br />
+              M.S. in Artificial Intelligence
+            </span>
+          </li>
+          <li>
+            <span class="time">2020–2023</span>
+            <span>
+              <strong>Academic Credit Bank System</strong><br />
+              B.S. in Computer Science
+            </span>
+          </li>
+        </ol>
       </section>
 
       <section class="docs-section" id="links" aria-labelledby="links-title">
